@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#ffffff"/>
+  <text x="150" y="24" text-anchor="middle" font-weight="bold" font-size="15">Before</text>
+  <text x="520" y="24" text-anchor="middle" font-weight="bold" font-size="15">After</text>
+  <line x1="300" y1="10" x2="300" y2="320" stroke="#bbb" stroke-dasharray="4 4"/>
+  <!-- Before -->
+  <rect x="50" y="45" width="200" height="40" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="150" y="70" text-anchor="middle">name = $1, or "world"</text>
+  <line x1="150" y1="85" x2="150" y2="125" stroke="#333" marker-end="url(#a)"/>
+  <rect x="50" y="125" width="200" height="40" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="150" y="150" text-anchor="middle">print "Hello, name!"</text>
+  <line x1="150" y1="165" x2="150" y2="205" stroke="#333" marker-end="url(#a)"/>
+  <rect x="50" y="205" width="200" height="40" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="150" y="230" text-anchor="middle">exit 0</text>
+  <!-- After -->
+  <rect x="420" y="45" width="200" height="40" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="520" y="70" text-anchor="middle">name = $1, or "world"</text>
+  <line x1="520" y1="85" x2="520" y2="115" stroke="#c62828" marker-end="url(#r)"/>
+  <polygon points="520,115 600,145 520,175 440,145" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+  <text x="520" y="142" text-anchor="middle" fill="#c62828">length of name</text>
+  <text x="520" y="158" text-anchor="middle" fill="#c62828">&gt; 20?</text>
+  <line x1="520" y1="175" x2="520" y2="215" stroke="#333" marker-end="url(#a)"/>
+  <text x="528" y="200" fill="#333">no</text>
+  <rect x="420" y="215" width="200" height="40" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="520" y="240" text-anchor="middle">print "Hello, name!"</text>
+  <line x1="520" y1="255" x2="520" y2="275" stroke="#333" marker-end="url(#a)"/>
+  <rect x="420" y="275" width="200" height="34" rx="6" fill="#f2f2f2" stroke="#333"/>
+  <text x="520" y="297" text-anchor="middle">exit 0</text>
+  <line x1="440" y1="145" x2="360" y2="145" stroke="#c62828"/>
+  <text x="400" y="138" text-anchor="middle" fill="#c62828">yes</text>
+  <rect x="310" y="185" width="100" height="70" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+  <line x1="360" y1="145" x2="360" y2="185" stroke="#c62828" marker-end="url(#r)"/>
+  <text x="360" y="205" text-anchor="middle" fill="#c62828" font-size="11">error message</text>
+  <text x="360" y="220" text-anchor="middle" fill="#c62828" font-size="11">to stderr,</text>
+  <text x="360" y="235" text-anchor="middle" fill="#c62828" font-size="11">nothing to stdout,</text>
+  <text x="360" y="250" text-anchor="middle" fill="#c62828" font-size="11">exit 1</text>
+</svg>
