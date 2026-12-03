@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" width="500" height="380" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D62728"/></marker>
+</defs>
+<rect width="500" height="380" fill="#FFFFFF"/>
+<text x="20" y="28" font-size="16" fill="#222222">Files of the repository, and their links</text>
+<rect x="20" y="45" width="150" height="40" rx="6" fill="#F5F5F5" stroke="#555555" stroke-width="1.5"/><text x="95.0" y="70.0" text-anchor="middle" font-size="15" font-weight="normal" fill="#222222">README.md</text>
+<rect x="20" y="120" width="150" height="40" rx="6" fill="#F5F5F5" stroke="#555555" stroke-width="1.5"/><text x="95.0" y="145.0" text-anchor="middle" font-size="15" font-weight="normal" fill="#222222">live/</text>
+<line x1="60" y1="160" x2="60" y2="190" stroke="#555555" stroke-width="1.5"/>
+<rect x="40" y="190" width="250" height="40" rx="6" fill="#F5F5F5" stroke="#555555" stroke-width="1.5"/><text x="165.0" y="215.0" text-anchor="middle" font-size="15" font-weight="normal" fill="#222222">decide-1-20261204-0013/</text>
+<line x1="80" y1="230" x2="80" y2="318" stroke="#555555" stroke-width="1.5"/>
+<line x1="80" y1="268" x2="110" y2="268" stroke="#555555" stroke-width="1.5"/>
+<line x1="80" y1="318" x2="110" y2="318" stroke="#555555" stroke-width="1.5"/>
+<path d="M170,65 H400 V260 H243" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#ag)"/><text x="410" y="165" font-size="13" font-weight="normal" fill="#555555">link</text>
+<path d="M240,318 H300 V278 H243" fill="none" stroke="#555555" stroke-width="1.5" marker-end="url(#ag)"/><text x="308" y="303" font-size="13" font-weight="normal" fill="#555555">link</text>
+<rect x="110" y="250" width="130" height="36" rx="6" fill="#FDECEC" stroke="#D62728" stroke-width="4"/><text x="175.0" y="273.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#D62728">first.md</text>
+<rect x="110" y="300" width="130" height="36" rx="6" fill="#F5F5F5" stroke="#555555" stroke-width="1.5"/><text x="175.0" y="323.0" text-anchor="middle" font-size="15" font-weight="normal" fill="#222222">second.md</text>
+<text x="20" y="362" font-size="13" font-weight="bold" fill="#D62728">This issue: the new page first.md, a heading and 1 sentence</text>
+</svg>
